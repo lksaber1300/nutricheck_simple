@@ -1,0 +1,20 @@
+[
+  {
+    "nom": "Pomme Golden",
+    "marque": "Produit frais",
+    "calories_100g": 52.0,
+    "nutriscore": "a"
+  },
+  {
+    "nom": "Yaourt nature",
+    "marque": "Danone",
+    "calories_100g": 61.0,
+    "nutriscore": "a"
+  },
+  {
+    "nom": "Pizza Margherita",
+    "marque": "Exemple",
+    "calories_100g": 235.0,
+    "nutriscore": "c"
+  }
+]
